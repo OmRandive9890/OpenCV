@@ -6,7 +6,7 @@ if image is None:
     print("Image not found")
 else:
     print("Image loaded")
-    resized = cv2.resize(image, (300, 300))
+    resized = cv2.resize(image, (300, 300))  # (new _width, new_height)
 
     cv2.imshow('Original Image', image)
     cv2.imshow('Resized Image', resized)
